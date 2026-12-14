@@ -55,7 +55,4 @@ Build a small Python app that reads data through a symlink, version it with Git,
     git log --oneline
     ```
 
-**Deliverables**
-At least three commits, a working `current` symlink, and `notes.md` with short answers to these two questions:
-1. What is the difference between a soft link and a hard link?
-2. What does `ln -sfn` do?
+
